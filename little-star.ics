@@ -6,78 +6,71 @@ METHOD:PUBLISH
 X-WR-CALNAME:Little Star Lunch Menu
 X-WR-CALDESC:Lunch menus for Little Star.
 BEGIN:VEVENT
-UID:little-star-2026-12-11@salineschools
-DTSTAMP:20261211T095733Z
-DTSTART;VALUE=DATE:20261211
-SUMMARY:Classic Cheese Pizza
-DESCRIPTION:Full menu:\nClassic Cheese Pizza\nSeasoned Corn\nAssorted Chilled Fruit\nLow Fat Milk
-END:VEVENT
-BEGIN:VEVENT
 UID:little-star-2026-12-14@salineschools
-DTSTAMP:20261211T095733Z
+DTSTAMP:20261212T102331Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Chicken Nuggets
 DESCRIPTION:Full menu:\nChicken Nuggets\nDinner Roll\nBarbecue Sauce\nBaked Beans\nAssorted Chilled Fruit\nLow Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:little-star-2026-12-15@salineschools
-DTSTAMP:20261211T095733Z
+DTSTAMP:20261212T102331Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Turkey Ham & Cheese on Pretzel Roll
 DESCRIPTION:Full menu:\nTurkey Ham & Cheese on Pretzel Roll\nSeasoned Corn\nAssorted Chilled Fruit\nLow Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:little-star-2026-12-16@salineschools
-DTSTAMP:20261211T095733Z
+DTSTAMP:20261212T102331Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Spaghetti with Chicken Meatballs
 DESCRIPTION:Full menu:\nSpaghetti with Chicken Meatballs\nBalsamic Roasted Summer Squash\nAssorted Chilled Fruit\nLow Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:little-star-2026-12-17@salineschools
-DTSTAMP:20261211T095733Z
+DTSTAMP:20261212T102331Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Whole Grain Waffle
 DESCRIPTION:Full menu:\nWhole Grain Waffle\nTurkey Sausage Link\nSyrup\nTater Tots\nAssorted Chilled Fruit\nLow Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:little-star-2026-12-18@salineschools
-DTSTAMP:20261211T095733Z
+DTSTAMP:20261212T102331Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:Classic Cheese Pizza
 DESCRIPTION:Full menu:\nClassic Cheese Pizza\nRoasted Broccoli\nAssorted Chilled Fruit\nLow Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:little-star-2027-01-04@salineschools
-DTSTAMP:20261211T095733Z
+DTSTAMP:20261212T102331Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Bacon Cheeseburger
 DESCRIPTION:Full menu:\nBacon Cheeseburger\nSeasoned Broccoli\nAssorted Chilled Fruit\nLow Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:little-star-2027-01-05@salineschools
-DTSTAMP:20261211T095733Z
+DTSTAMP:20261212T102331Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Beef Nachos
 DESCRIPTION:Full menu:\nBeef Nachos\nSeasoned Black Beans\nAssorted Chilled Fruit\nLow Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:little-star-2027-01-06@salineschools
-DTSTAMP:20261211T095733Z
+DTSTAMP:20261212T102331Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Crispy Chicken Patty Sandwich
 DESCRIPTION:Full menu:\nCrispy Chicken Patty Sandwich\nRoasted Broccoli\nAssorted Chilled Fruit\nLow Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:little-star-2027-01-07@salineschools
-DTSTAMP:20261211T095733Z
+DTSTAMP:20261212T102331Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Mini  French Toast
 DESCRIPTION:Full menu:\nMini  French Toast\nTurkey Sausage Link\nHash Brown Patty\nAssorted Chilled Fruit\nLow Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:little-star-2027-01-08@salineschools
-DTSTAMP:20261211T095733Z
+DTSTAMP:20261212T102331Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Classic Cheese Pizza
 DESCRIPTION:Full menu:\nClassic Cheese Pizza\nSeasoned Corn\nAssorted Chilled Fruit\nLow Fat Milk
