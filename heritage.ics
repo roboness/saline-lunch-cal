@@ -7,121 +7,128 @@ X-WR-CALNAME:Heritage School Lunch Menu
 X-WR-CALDESC:Lunch menus for Heritage School.
 BEGIN:VEVENT
 UID:heritage-2027-01-04@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Bacon Cheeseburger
 DESCRIPTION:Full menu:\nBacon Cheeseburger\nFrench Fries\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nRomaine Lettuce\nBaby Carrots & Celery Sticks\nGarbanzo Beans\nBroccoli\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-05@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Beef Nachos
 DESCRIPTION:Full menu:\nBeef Nachos\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nRomaine Lettuce\nBaby Carrots & Celery Sticks\nGarbanzo Beans\nBroccoli\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-06@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Whole Grain French Toast Sticks
 DESCRIPTION:Full menu:\nWhole Grain French Toast Sticks\nTurkey Sausage Link\nHash Brown Patty\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nRomaine Lettuce\nBaby Carrots & Celery Sticks\nGarbanzo Beans\nBroccoli\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-07@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Jumbo Whole Muscle Chicken Tenders
 DESCRIPTION:Full menu:\nJumbo Whole Muscle Chicken Tenders\nDinner Roll\nSweet Potato Fries\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nRomaine Lettuce\nBaby Carrots & Celery Sticks\nGarbanzo Beans\nBroccoli\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-08@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Classic Pepperoni Pizza
 DESCRIPTION:Full menu:\nClassic Pepperoni Pizza\nClassic Cheese Pizza\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nRomaine Lettuce\nBaby Carrots & Celery Sticks\nGarbanzo Beans\nBroccoli\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-11@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Chicken Nuggets
 DESCRIPTION:Full menu:\nChicken Nuggets\nDinner Roll\nBBQ Sauce\nVegetarian Baked Beans\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nCorn & Black Bean Salsa Salad\nSliced Cucumbers\nFresh Broccoli Florets\nFresh Carrots\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-12@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Turkey Ham & Cheese on Pretzel Roll
 DESCRIPTION:Full menu:\nTurkey Ham & Cheese on Pretzel Roll\nSeasoned Corn\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nCorn & Black Bean Salsa Salad\nSliced Cucumbers\nFresh Broccoli Florets\nFresh Carrots\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-13@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Whole Grain Waffle
 DESCRIPTION:Full menu:\nWhole Grain Waffle\nTurkey Sausage Link\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nCorn & Black Bean Salsa Salad\nSliced Cucumbers\nFresh Broccoli Florets\nFresh Carrots\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-14@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Turkey Corn Dog
 DESCRIPTION:Full menu:\nTurkey Corn Dog\nWaffle Fries\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nCorn & Black Bean Salsa Salad\nSliced Cucumbers\nFresh Broccoli Florets\nFresh Carrots\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-15@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Classic Pepperoni Pizza
 DESCRIPTION:Full menu:\nClassic Pepperoni Pizza\nClassic Cheese Pizza\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nCorn & Black Bean Salsa Salad\nSliced Cucumbers\nFresh Broccoli Florets\nFresh Carrots\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-19@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Cheese Stuffed Breadsticks
 DESCRIPTION:Full menu:\nCheese Stuffed Breadsticks\nPizza Sauce\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nRomaine Lettuce\nBaby Carrots & Celery Sticks\nGarbanzo Beans\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-20@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Whole Grain French Toast Sticks
 DESCRIPTION:Full menu:\nWhole Grain French Toast Sticks\nTurkey Sausage Link\nSyrup\nHash Brown Patty\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nRomaine Lettuce\nBaby Carrots & Celery Sticks\nGarbanzo Beans\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-21@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Classic Chicken Sandwich
 DESCRIPTION:Full menu:\nClassic Chicken Sandwich\nWaffle Fries\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nRomaine Lettuce\nBaby Carrots & Celery Sticks\nGarbanzo Beans\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-22@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:Classic Pepperoni Pizza
 DESCRIPTION:Full menu:\nClassic Pepperoni Pizza\nClassic Cheese Pizza\nMuffin\, Goldfish & Yogurt Fun Lunch\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nRomaine Lettuce\nBaby Carrots & Celery Sticks\nGarbanzo Beans\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-25@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:BBQ Rib-B-Q Sandwich
 DESCRIPTION:Full menu:\nBBQ Rib-B-Q Sandwich\nVegetarian Baked Beans\nHummus Dip with Veggies & Bread\nCheddar Goldfish Crackers\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nSliced Cucumbers\nBlack Beans\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-26@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Sweet & Sour Chicken with Pineapple & Bell Peppers
 DESCRIPTION:Full menu:\nSweet & Sour Chicken with Pineapple & Bell Peppers\nVegetable Fried Rice\nHummus Dip with Veggies & Bread\nCheddar Goldfish Crackers\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nSliced Cucumbers\nBlack Beans\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-2027-01-27@salineschools
-DTSTAMP:20261230T010951Z
+DTSTAMP:20261231T005141Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:Mini Maple Pancakes
 DESCRIPTION:Full menu:\nMini Maple Pancakes\nTurkey Sausage Link\nHummus Dip with Veggies & Bread\nCheddar Goldfish Crackers\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nCorn & Black Bean Salsa Salad\nSliced Cucumbers\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-2027-01-28@salineschools
+DTSTAMP:20261231T005141Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Mashed Potato & Chicken Bowl
+DESCRIPTION:Full menu:\nMashed Potato & Chicken Bowl\nDinner Roll\nHummus Dip with Veggies & Bread\nCheddar Goldfish Crackers\nAssorted Fruit Juice\nAssorted Chilled Fruit\nFresh Whole Fruit\nSliced Cucumbers\nBlack Beans\nKetchup Packet\nMustard Packet\nMayonnaise\nRanch Dressing\nLow Fat Milk\nChocolate Low Fat Milk
 END:VEVENT
 END:VCALENDAR
